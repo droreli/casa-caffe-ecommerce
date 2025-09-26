@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Casa Caffè Store | Espresso Machines</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Inter:wght@300;400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles/global.css" />
+    <script defer src="scripts/cart.js"></script>
+  </head>
+  <body class="store">
+    <header class="site-header">
+      <a class="logo" href="index.html">Casa Caffè</a>
+      <nav class="main-nav">
+        <button class="cart-toggle" data-cart-toggle>
+          Cart<span data-cart-count>0</span>
+        </button>
+      </nav>
+    </header>
+
+    <main>
+      <section class="store-hero">
+        <p class="eyebrow">Casa Collection</p>
+        <h1>Espresso Machines</h1>
+        <p>
+          Minimal lines. Maximum extraction. Explore instruments engineered for
+          purists of the espresso ritual.
+        </p>
+      </section>
+
+      <section class="product-grid" data-product-grid></section>
+    </main>
+
+    <aside class="cart-panel" data-cart-panel>
+      <div class="cart-panel__header">
+        <h2>Your Selection</h2>
+        <button
+          class="cart-panel__close"
+          data-cart-toggle
+          aria-label="Close cart"
+        >
+          ×
+        </button>
+      </div>
+      <div class="cart-panel__content" data-cart-items>
+        <p class="cart-panel__empty">Your cart is thoughtfully empty.</p>
+      </div>
+      <div class="cart-panel__footer">
+        <div class="cart-panel__total">
+          <span>Total</span>
+          <span data-cart-total>$0</span>
+        </div>
+        <button class="cart-panel__checkout" data-cart-checkout disabled>
+          Checkout
+        </button>
+      </div>
+    </aside>
+
+    <div class="cart-panel__backdrop" data-cart-backdrop></div>
+  </body>
+</html>
